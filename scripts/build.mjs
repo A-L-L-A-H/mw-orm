@@ -28,7 +28,12 @@ for (const [dir, manifest] of manifests) {
 const dependencies = new Map();
 for (const [dir, manifest] of manifests) {
   const edges = new Set();
-  for (const field of ['dependencies', 'devDependencies', 'optionalDependencies', 'peerDependencies']) {
+  for (const field of [
+    'dependencies',
+    'devDependencies',
+    'optionalDependencies',
+    'peerDependencies',
+  ]) {
     for (const [dependency, range] of Object.entries(manifest[field] ?? {})) {
       if (range !== 'workspace:*') continue;
       const dependencyDir = dirByName.get(dependency);

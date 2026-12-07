@@ -6,12 +6,14 @@
   "description": "MoonWitness ORM and server-side domain packages, publishable to npm.",
   "license": "ISC",
   "packageManager": "bun@1.4.5",
-  "workspaces": ["packages/*"],
+  "workspaces": [
+    "packages/*"
+  ],
   "scripts": {
     "build": "bun scripts/build.mjs",
     "typecheck": "bun run build",
     "test": "bun scripts/test.mjs",
-    "test:unit:ci": "bun run build && bun scripts/test.mjs",
+    "test:unit:ci": "bun run build \u0026\u0026 bun scripts/test.mjs",
     "lint": "eslint .",
     "format:check": "prettier --check ."
   },
@@ -22,5 +24,8 @@
     "prettier": "^3.9.9",
     "typescript": "~5.7.3",
     "typescript-eslint": "^8.71.0"
+  },
+  "overrides": {
+    "objection": "3.1.5"
   }
 }
