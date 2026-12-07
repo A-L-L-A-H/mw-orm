@@ -1,0 +1,26 @@
+{
+  "name": "mw-orm",
+  "private": true,
+  "version": "2.1.0-rc.2",
+  "type": "module",
+  "description": "MoonWitness ORM and server-side domain packages, publishable to npm.",
+  "license": "ISC",
+  "packageManager": "bun@1.4.5",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "build": "bun scripts/build.mjs",
+    "typecheck": "bun run build",
+    "test": "bun scripts/test.mjs",
+    "test:unit:ci": "bun run build && bun scripts/test.mjs",
+    "lint": "eslint .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.11.0",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.9.9",
+    "typescript": "~5.7.3",
+    "typescript-eslint": "^8.71.0"
+  }
+}
