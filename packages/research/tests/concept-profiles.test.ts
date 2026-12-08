@@ -15,7 +15,10 @@ import {
 } from '../src/index.js';
 const schema = JSON.parse(
   await readFile(
-    new URL('../../../packages/knowledge/ontology/domains/concept-profile.schema.json', import.meta.url),
+    new URL(
+      '../../../packages/knowledge/ontology/domains/concept-profile.schema.json',
+      import.meta.url
+    ),
     'utf8'
   )
 );
