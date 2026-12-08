@@ -9,7 +9,7 @@ on:
 jobs:
   verify:
     name: Build, lint, test
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, X64, default]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -17,7 +17,7 @@ jobs:
       - name: Setup Bun
         uses: oven-sh/setup-bun@v2
         with:
-          bun-version: latest
+          bun-version: '1.4.5'
 
       - name: Install dependencies
         run: bun install --frozen-lockfile
