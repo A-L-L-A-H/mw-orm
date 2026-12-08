@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { createJsonSchemaValidator, type KnowledgeValidationResult } from '@moonwitness/knowledge';
 import type { Knex } from 'knex';
-import storyEpisodeSchema from '../../../ontology/domains/story-episode.schema.json' with { type: 'json' };
+import storyEpisodeSchema from '@moonwitness/knowledge/ontology/domains/story-episode.schema.json' with { type: 'json' };
 import { canonicalResearchJson } from './research-release.js';
 import {
   assertActiveCompanyEditor,

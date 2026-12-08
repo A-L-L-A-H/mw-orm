@@ -4,7 +4,7 @@ import {
   type JsonSchemaContract,
   type KnowledgeValidationResult,
 } from '@moonwitness/knowledge';
-import conceptProfileSchema from '../../../ontology/domains/concept-profile.schema.json' with { type: 'json' };
+import conceptProfileSchema from '@moonwitness/knowledge/ontology/domains/concept-profile.schema.json' with { type: 'json' };
 import { validateResearchEvidenceReference, type ResearchEvidenceReference } from './evidence.js';
 import {
   isConceptProfileReviewDecisionForCompany,

@@ -95,7 +95,7 @@ const syntheticProfile = {
 };
 const productionProfile = JSON.parse(
   await readFile(
-    new URL('../../../research/profiles/quran-primary-v1.json', import.meta.url),
+    new URL('../../../packages/knowledge/ontology/profiles/quran-primary-v1.json', import.meta.url),
     'utf8'
   )
 ) as { id: string; authorized_passages: Array<Record<string, unknown>> };

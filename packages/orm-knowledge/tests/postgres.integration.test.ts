@@ -10,7 +10,7 @@ import { manifest as baseManifest } from '@moonwitness/orm-base';
 import { jobsManifest } from '@moonwitness/jobs';
 import { manifest as notificationManifest } from '@moonwitness/orm-notification';
 import { manifest as workflowManifest, startWorkflow } from '@moonwitness/orm-workflow';
-import { readQuranPassage, readTextualWitnessPassageSnapshot } from '@moonwitness/corpus';
+import { readQuranPassage, readTextualWitnessPassageSnapshot } from '@moonwitness/orm-corpus';
 import {
   activateResearchGraphRelease,
   applyPrivacyRevocation,

@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import profile from '../../../research/profiles/quran-primary-v1.json' with { type: 'json' };
+import profile from '@moonwitness/knowledge/ontology/profiles/quran-primary-v1.json' with { type: 'json' };
 import {
   projectResearchSemanticAnnotation,
   validateResearchSemanticAnnotation,

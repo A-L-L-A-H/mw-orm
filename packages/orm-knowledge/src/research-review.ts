@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { readQuranPassageSnapshot, readTextualWitnessPassage } from '@moonwitness/corpus';
+import { readQuranPassageSnapshot, readTextualWitnessPassage } from '@moonwitness/orm-corpus';
 import {
   appendResearchReviewEvent,
   resolveResearchEvidenceReference,

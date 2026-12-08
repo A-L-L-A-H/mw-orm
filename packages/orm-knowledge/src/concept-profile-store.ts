@@ -8,7 +8,7 @@ import {
   type TrustedConceptEvidenceResolution,
 } from '@moonwitness/research';
 import type { Knex } from 'knex';
-import { readQuranPassageSnapshot, readTextualWitnessPassageSnapshot } from '@moonwitness/corpus';
+import { readQuranPassageSnapshot, readTextualWitnessPassageSnapshot } from '@moonwitness/orm-corpus';
 import { canonicalResearchJson } from './research-release.js';
 import {
   resolveConceptProfileEvidence,

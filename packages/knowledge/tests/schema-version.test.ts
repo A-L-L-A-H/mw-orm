@@ -18,16 +18,16 @@ function readJson(relativePath: string): Record<string, unknown> {
   >;
 }
 
-const registrySchema = readJson('../../../ontology/versions/version-registry.schema.json');
-const registry = readJson('../../../ontology/versions/registry.json');
+const registrySchema = readJson('../ontology/versions/version-registry.schema.json');
+const registry = readJson('../ontology/versions/registry.json');
 const ontologyRecordSchema = readJson(
-  '../../../ontology/versions/ontology/1.0.0/knowledge-record.schema.json'
+  '../ontology/versions/ontology/1.0.0/knowledge-record.schema.json'
 );
 const provenanceSchema = readJson(
-  '../../../ontology/versions/ontology/1.0.0/provenance-graph.schema.json'
+  '../ontology/versions/ontology/1.0.0/provenance-graph.schema.json'
 );
 const corpusManifestSchema = readJson(
-  '../../../ontology/versions/corpus/1.0.0/source-artifact-manifest.schema.json'
+  '../ontology/versions/corpus/1.0.0/source-artifact-manifest.schema.json'
 );
 const availableSchemaPaths = new Set([
   'ontology/1.0.0/knowledge-record.schema.json',

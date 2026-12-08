@@ -40,7 +40,7 @@
       },
     },
     "packages/corpus": {
-      "name": "@moonwitness/corpus",
+      "name": "@moonwitness/orm-corpus",
       "version": "2.1.0-rc.2",
       "dependencies": {
         "@moonwitness/knowledge": "workspace:*",
@@ -71,7 +71,7 @@
     },
     "packages/knowledge": {
       "name": "@moonwitness/knowledge",
-      "version": "2.1.0-rc.2",
+      "version": "2.1.0-rc.3",
       "dependencies": {
         "ajv": "^8.20.0",
         "ajv-formats": "^3.0.1",
@@ -187,12 +187,12 @@
     },
     "packages/orm-knowledge": {
       "name": "@moonwitness/orm-knowledge",
-      "version": "2.1.0-rc.2",
+      "version": "2.1.0-rc.3",
       "dependencies": {
-        "@moonwitness/corpus": "workspace:*",
         "@moonwitness/knowledge": "workspace:*",
         "@moonwitness/orm": "workspace:*",
         "@moonwitness/orm-base": "workspace:*",
+        "@moonwitness/orm-corpus": "workspace:*",
         "@moonwitness/orm-workflow": "workspace:*",
         "@moonwitness/research": "workspace:*",
         "objection": "^3.1.5",
@@ -336,7 +336,7 @@
     },
     "packages/research": {
       "name": "@moonwitness/research",
-      "version": "2.1.0-rc.2",
+      "version": "2.1.0-rc.3",
       "dependencies": {
         "@moonwitness/knowledge": "workspace:*",
         "ajv": "^8.20.0",
@@ -455,8 +455,6 @@
 
     "@moonwitness/auth": ["@moonwitness/auth@workspace:packages/auth"],
 
-    "@moonwitness/corpus": ["@moonwitness/corpus@workspace:packages/corpus"],
-
     "@moonwitness/jobs": ["@moonwitness/jobs@workspace:packages/jobs"],
 
     "@moonwitness/knowledge": ["@moonwitness/knowledge@workspace:packages/knowledge"],
@@ -470,6 +468,8 @@
     "@moonwitness/orm-ai-usage": ["@moonwitness/orm-ai-usage@workspace:packages/orm-ai-usage"],
 
     "@moonwitness/orm-base": ["@moonwitness/orm-base@workspace:packages/orm-base"],
+
+    "@moonwitness/orm-corpus": ["@moonwitness/orm-corpus@workspace:packages/corpus"],
 
     "@moonwitness/orm-integration": ["@moonwitness/orm-integration@workspace:packages/orm-integration"],
 

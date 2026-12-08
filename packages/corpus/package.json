@@ -1,5 +1,5 @@
 {
-  "name": "@moonwitness/corpus",
+  "name": "@moonwitness/orm-corpus",
   "version": "2.1.0-rc.2",
   "description": "Deterministic offline corpus ingestion",
   "type": "module",
