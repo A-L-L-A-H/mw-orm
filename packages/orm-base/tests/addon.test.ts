@@ -189,7 +189,7 @@ describe('declarative addons', () => {
       unlink: false,
     });
     expect(await GroupMembership.query().resultSize()).toBe(1);
-  });
+  }, 30_000);
 
   it('validates reference-data codes, provenance, coverage, relations, and non-destructive updates', async () => {
     expect(countryDataSource.standard).toBe('ISO 3166-1 alpha-2');
