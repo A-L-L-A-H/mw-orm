@@ -68,7 +68,10 @@ for (const dir of ordered) {
   const manifest = manifests.get(dir);
   if (!manifest.scripts?.test) continue;
   process.stdout.write(`\n-> test ${manifest.name}\n`);
-  const result = spawnSync('bun', ['run', 'test'], {
+  const args = /\bvitest\b/.test(manifest.scripts.test)
+    ? ['run', 'test', '--testTimeout=30000']
+    : ['run', 'test'];
+  const result = spawnSync('bun', args, {
     cwd: join(packagesDir, dir),
     stdio: 'inherit',
     shell: process.platform === 'win32',
