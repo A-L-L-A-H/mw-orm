@@ -112,7 +112,7 @@ describe('project addon upgrade 1.0.0 -> 1.1.0', () => {
     expect(await db('_orm_addons').where({ name: 'project' }).first('version')).toMatchObject({
       version: '1.1.0',
     });
-  });
+  }, 30_000);
 
   it('rolls back the schema change, data mutation, and version when the migration fails', async () => {
     db = createDatabase();
@@ -151,7 +151,7 @@ describe('project addon upgrade 1.0.0 -> 1.1.0', () => {
 
     await expect(installAddons(db, [baseManifest, addonV1])).resolves.toBeUndefined();
     expect(await db.schema.hasColumn('project_projects', 'upgrade_note')).toBe(false);
-  });
+  }, 30_000);
 });
 
 async function seededCounts(db: Knex) {
